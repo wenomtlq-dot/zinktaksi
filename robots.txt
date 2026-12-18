@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://zinktaksi.com/sitemap.xml
+Sitemap: https://zinktaksi.com.tr/sitemap.xml
